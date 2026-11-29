@@ -353,4 +353,8 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0079-word-search](https://github.com/TarasTTN/leetcode-solutions/tree/master/0079-word-search) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/TarasTTN/leetcode-solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
