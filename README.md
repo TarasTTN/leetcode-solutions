@@ -414,4 +414,5 @@ leetcode-solutions/
 | [1517-find-users-with-valid-e-mails](https://github.com/TarasTTN/leetcode-solutions/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/TarasTTN/leetcode-solutions/tree/master/1527-patients-with-a-condition) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/TarasTTN/leetcode-solutions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [1587-bank-account-summary-ii](https://github.com/TarasTTN/leetcode-solutions/tree/master/1587-bank-account-summary-ii) |
 <!---LeetCode Topics End-->
